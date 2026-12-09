@@ -47,7 +47,7 @@ semestrdə həmin kursu yenidən götürmək olar.
 ## Gedişat
 
 - [x] README
-- [ ] normalization.pdf
+- [x] normalization.pdf
 - [ ] schema.sql
 - [ ] er_diagram.png
 - [ ] data.sql
