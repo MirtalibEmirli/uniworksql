@@ -1,0 +1,21 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Redaktor
+.vscode/
+.idea/
+*.swp
+
+# Müvəqqəti / lokal fayllar
+*.log
+*.tmp
+*.bak
+dump.sql
+
+# Tapsiriq fayli (repoya daxil edilmir)
+SQL_Layihe_Kurs_Qeydiyyati*.pdf
+
+# PDF-in HTML menbeyi (lokal, repoya daxil edilmir)
+normalization.html
