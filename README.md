@@ -50,5 +50,5 @@ semestrdə həmin kursu yenidən götürmək olar.
 - [x] normalization.pdf
 - [x] schema.sql
 - [ ] er_diagram.png
-- [ ] data.sql
+- [x] data.sql
 - [ ] queries.sql
