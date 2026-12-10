@@ -51,4 +51,4 @@ semestrdə həmin kursu yenidən götürmək olar.
 - [x] schema.sql
 - [ ] er_diagram.png
 - [x] data.sql
-- [ ] queries.sql
+- [x] queries.sql
