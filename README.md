@@ -49,6 +49,6 @@ semestrdə həmin kursu yenidən götürmək olar.
 - [x] README
 - [x] normalization.pdf
 - [x] schema.sql
-- [ ] er_diagram.png
+- [x] er_diagram.png
 - [x] data.sql
 - [x] queries.sql
