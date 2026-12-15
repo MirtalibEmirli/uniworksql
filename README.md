@@ -4,7 +4,8 @@ Verilənlər bazası fənni üzrə fərdi SQL layihəm. Qeydiyyat ofisinin hər 
 bir Excel cədvəlində saxlayan sistemini normallaşdırıb normal relyasiyalı
 bazaya çevirmişəm.
 
-**Mirtalib Əmirli** — Tələbə ID: `0013/AT00372805`
+**Mirtalib Əmirli** — Tələbə ID: `0013/AT00372805`  
+**Melahet Orucova** — Tələbə ID: `0013/AT00372852`
 **DBMS:** MySQL 8
 
 ## Fayllar
