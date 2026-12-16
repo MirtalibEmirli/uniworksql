@@ -1,11 +1,12 @@
 # Tələbələrin kurslara qeydiyyatı
 
-Verilənlər bazası fənni üzrə fərdi SQL layihəm. Qeydiyyat ofisinin hər şeyi
+Verilənlər bazası fənni üzrə SQL layihəmiz. Qeydiyyat ofisinin hər şeyi
 bir Excel cədvəlində saxlayan sistemini normallaşdırıb normal relyasiyalı
-bazaya çevirmişəm.
+bazaya çevirmişik.
 
 **Mirtalib Əmirli** — Tələbə ID: `0013/AT00372805`  
-**Melahet Orucova** — Tələbə ID: `0013/AT00372852`
+**Melahet Orucova** — Tələbə ID: `0013/AT00372852`  
+**Nəzrin Kərimova** — Tələbə ID: `0013/AT00372935`  
 **DBMS:** MySQL 8
 
 ## Fayllar
